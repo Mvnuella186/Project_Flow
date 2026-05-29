@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.login-page {
+  background: radial-gradient(circle at top left, rgba(63, 81, 255, 0.18), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.18), transparent 22%),
+    linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+}
+
+.login-card {
+  border-radius: 34px;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 32px 80px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  overflow: hidden;
+}
+
+.login-card .card-body {
+  min-width: 320px;
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    border-radius: 28px;
+    margin: 0 1rem;
+  }
+}
